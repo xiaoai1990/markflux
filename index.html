@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MarkFlux 免费图片加水印工具：浏览器本地处理，不上传服务器。支持文字水印、透明度、颜色、覆盖密度，导出 JPG / PNG / WebP。"
+    />
+    <meta
+      name="keywords"
+      content="MarkFlux,免费水印,免费图片水印,本地处理,隐私水印,PNG,JPG,WebP,在线水印工具"
+    />
+    <meta name="robots" content="index,follow" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>MarkFlux 免费图片水印工具 | 本地处理不上传</title>
+  </head>
+  <body>
+    <div class="scanline" aria-hidden="true"></div>
+    <div id="app" class="app">
+      <aside class="rail" id="rail-root" aria-label="品牌"></aside>
+      <main class="main">
+        <header class="topbar" id="intro-root"></header>
+        <div class="workspace">
+          <section class="preview-wrap" id="preview-root" aria-label="预览与上传"></section>
+          <aside class="panel-wrap" id="panel-root" aria-label="水印参数"></aside>
+        </div>
+      </main>
+    </div>
+    <svg class="noise-filter-defs" aria-hidden="true" width="0" height="0">
+      <filter id="noiseFilter">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" stitchTiles="stitch" />
+        <feColorMatrix type="saturate" values="0" />
+      </filter>
+    </svg>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
